@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(powershell.exe -Command \"Get-Content -Path 'C:\\\\Users\\\\12637\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--IdeaProjects-Pygame-MemoryFlip\\\\tasks\\\\b455a16.output'\":*)",
+      "Bash(powershell.exe -Command:*)"
+    ]
+  }
+}
